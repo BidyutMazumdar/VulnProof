@@ -1,0 +1,112 @@
+
+cff-version: 1.2.0
+message: >-
+  If you use, evaluate, reference, or otherwise build upon
+  VulnProof™, please cite the specific software release using
+  the bibliographic information provided in this file.
+  For the exact archived release, use the version-specific DOI.
+  For the continuing software release collection, use the
+  all-versions Concept DOI.
+
+title: >-
+  VulnProof™ — Intelligent Vulnerability Evidence,
+  Cryptographic Assurance, Software Product Impact Intelligence
+  & Cyber Resilience Regulatory Response System
+
+type: software
+
+authors:
+  - family-names: Mazumdar
+    given-names: Bidyut
+    orcid: "https://orcid.org/0009-0007-5615-3558"
+
+abstract: >-
+  VulnProof™ is a proprietary, software-based commercial
+  intellectual property system for structured vulnerability
+  evidence representation, software product and component
+  impact mapping, cryptographic evidence integrity,
+  digital-signature verification, tamper-evident audit-event
+  processing, and time-aware regulatory-response documentation.
+
+  The documented software materials include a Python reference
+  implementation, structured vulnerability evidence models,
+  JSON schemas, Ed25519 digital-signature mechanisms,
+  SHA-256 integrity verification, audit-chain validation,
+  a software-side key-provider abstraction, a local PEM-based
+  key-provider implementation for controlled development and
+  testing, regulatory-response milestone calculations,
+  automated verification tests, technical documentation,
+  software bill of materials (SBOM), release-integrity
+  materials, and proprietary commercial licensing documentation.
+
+  Version 1.0.1 is the current documented release in the
+  published Zenodo collection, incorporating maintenance
+  refinements, additional integrity-validation controls,
+  expanded automated tests, and updated technical and
+  licensing documentation. Version 1.0.0 is retained as
+  the previous historical release generation.
+
+  VulnProof™ is positioned as proprietary commercial software
+  intellectual property intended for separately negotiated
+  and expressly authorised licensing arrangements.
+  Public repository visibility and bibliographic citation
+  do not grant open-source permissions or commercial
+  exploitation rights.
+
+  The documented implementation does not constitute
+  independent security certification, formal verification,
+  a managed cybersecurity service, hosted SaaS infrastructure,
+  an official regulatory determination, legal advice,
+  or a guarantee of regulatory compliance.
+  Third-party components and materials remain subject
+  to their respective rights and licence conditions.
+
+version: "1.0.1"
+
+date-released: "2026-11-21"
+
+doi: "10.5281/zenodo.24412343"
+
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24412342"
+    description: >-
+      All-versions Concept DOI identifying the VulnProof™
+      release collection and its associated version history.
+
+url: "https://doi.org/10.5281/zenodo.24412343"
+
+repository-code: "https://github.com/BidyutMazumdar/VulnProof"
+
+keywords:
+  - VulnProof
+  - Vulnerability Evidence Management
+  - Vulnerability Evidence Passport
+  - Software Supply Chain Security
+  - Software Product Impact Mapping
+  - Cryptographic Evidence Integrity
+  - Digital Signature Verification
+  - Ed25519
+  - SHA-256
+  - Tamper-Evident Audit Logging
+  - Cryptographic Audit-Chain Validation
+  - Software Security Architecture
+  - Cyber Resilience
+  - Cybersecurity Governance
+  - European Union Cyber Resilience Act
+  - Regulatory Response Documentation
+  - Python Reference Implementation
+  - Software Bill of Materials
+  - Commercial Software Intellectual Property
+  - Proprietary Software Licensing
+
+notes: >-
+  Copyright © 2026 Bidyut Mazumdar. All Rights Reserved.
+  VulnProof™ Proprietary Commercial IP License v1.0.1 —
+  All Rights Reserved. Commercial use, deployment,
+  reproduction, modification, distribution, sublicensing,
+  and other exploitation of protected materials require
+  separate written authorisation from the rights holder.
+  This citation metadata does not constitute a licence grant.
+  No open-source licence is granted. Third-party materials
+  remain subject to their respective rights and licence terms.
