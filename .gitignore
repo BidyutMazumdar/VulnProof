@@ -1,0 +1,365 @@
+
+# =============================================================================
+# VulnProof™
+# Intelligent Vulnerability Evidence, Cryptographic Assurance,
+# Software Product Impact Intelligence & Cyber Resilience Regulatory Response
+#
+# Copyright (c) 2026 Bidyut Mazumdar. All Rights Reserved.
+# Proprietary Commercial Software Intellectual Property.
+#
+# Purpose:
+# Prevent accidental inclusion of local environments, credentials, private
+# cryptographic material, confidential evidence, temporary artifacts and
+# generated outputs in version control.
+#
+# IMPORTANT:
+# This file is a repository hygiene safeguard. It is not a security boundary,
+# access-control mechanism, encryption control or substitute for secret
+# management and release verification.
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# 1. Python bytecode and interpreter artifacts
+# -----------------------------------------------------------------------------
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.python-version
+
+
+# -----------------------------------------------------------------------------
+# 2. Python environments and local dependency installations
+# -----------------------------------------------------------------------------
+
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+.python_env/
+pip-wheel-metadata/
+
+# -----------------------------------------------------------------------------
+# 3. Python packaging and build artifacts
+# -----------------------------------------------------------------------------
+
+build/
+dist/
+wheelhouse/
+*.egg-info/
+.eggs/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+
+# -----------------------------------------------------------------------------
+# 4. Test, coverage and quality-tool outputs
+# -----------------------------------------------------------------------------
+
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+nosetests.xml
+test-results/
+test-results-*/
+junit.xml
+*.cover
+.hypothesis/
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.dmypy.json
+.pyright/
+.cache/
+
+
+# -----------------------------------------------------------------------------
+# 5. Environment variables and local configuration
+# -----------------------------------------------------------------------------
+
+.env
+.env.*
+!.env.example
+!.env.template
+
+*.local
+local.settings.json
+secrets.json
+secret.json
+credentials.json
+credentials.local.json
+
+# -----------------------------------------------------------------------------
+# 6. Cryptographic private keys and sensitive key material
+# -----------------------------------------------------------------------------
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pkcs12
+*.der
+
+# SSH private keys and local SSH configuration
+id_rsa
+id_ecdsa
+id_ed25519
+id_dsa
+.ssh/
+
+# Local cryptographic key stores and provider data
+.private_keys/
+private_keys/
+private-key-store/
+key-store/
+keystore/
+.local-keys/
+crypto-secrets/
+
+# -----------------------------------------------------------------------------
+# 7. Certificates and local TLS material
+# -----------------------------------------------------------------------------
+
+# Local certificates and certificate requests
+*.csr
+*.crt
+*.cer
+
+# NOTE:
+# Public CA certificates and intentionally distributed test certificates
+# should be explicitly reviewed and force-added only when appropriate.
+
+
+# -----------------------------------------------------------------------------
+# 8. Credentials, tokens and authentication material
+# -----------------------------------------------------------------------------
+
+*.token
+*.secret
+*.credentials
+*.credential
+auth.json
+token.json
+access_token*
+refresh_token*
+service-account*.json
+
+# -----------------------------------------------------------------------------
+# 9. Sensitive vulnerability evidence and confidential records
+# -----------------------------------------------------------------------------
+
+# Local evidence exports and confidential case records
+private-evidence/
+confidential-evidence/
+sensitive-evidence/
+customer-evidence/
+customer-data/
+restricted-evidence/
+evidence-private/
+
+# Local vulnerability and incident exports
+private-reports/
+confidential-reports/
+incident-data/
+security-case-data/
+customer-security-data/
+
+# Local audit exports and sensitive event records
+private-audit/
+confidential-audit/
+audit-private/
+audit-exports/
+
+# -----------------------------------------------------------------------------
+# 10. Runtime databases, local state and generated application data
+# -----------------------------------------------------------------------------
+
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-journal
+
+instance/
+runtime/
+runtime-data/
+local-data/
+local-state/
+state/
+storage/
+uploads/
+downloads/
+
+# -----------------------------------------------------------------------------
+# 11. Logs, traces and diagnostic outputs
+# -----------------------------------------------------------------------------
+
+*.log
+*.log.*
+logs/
+log/
+trace/
+traces/
+debug/
+diagnostics/
+crash-reports/
+
+# -----------------------------------------------------------------------------
+# 12. Temporary and intermediate files
+# -----------------------------------------------------------------------------
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*.swn
+*~
+*.part
+*.partial
+*.lock.tmp
+
+tmp/
+temp/
+temporary/
+scratch/
+work/
+working/
+staging-local/
+
+# -----------------------------------------------------------------------------
+# 13. Generated archives and local export packages
+# -----------------------------------------------------------------------------
+
+# General local archive outputs
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Local generated release/export directories
+local-release/
+release-output/
+export-output/
+generated-archives/
+package-output/
+
+# -----------------------------------------------------------------------------
+# 14. Operating system metadata
+# -----------------------------------------------------------------------------
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -----------------------------------------------------------------------------
+# 15. IDEs and editor-specific local configuration
+# -----------------------------------------------------------------------------
+
+.idea/
+.vscode/
+*.code-workspace
+*.sublime-workspace
+*.sublime-project
+.project
+.classpath
+.settings/
+.history/
+.fleet/
+.zed/
+
+# -----------------------------------------------------------------------------
+# 16. Jupyter and interactive development artifacts
+# -----------------------------------------------------------------------------
+
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# -----------------------------------------------------------------------------
+# 17. Documentation build and static-site outputs
+# -----------------------------------------------------------------------------
+
+_site/
+site/
+docs/_build/
+docs/site/
+.sphinx-build/
+mkdocs_build/
+
+# -----------------------------------------------------------------------------
+# 18. Local container and infrastructure state
+# -----------------------------------------------------------------------------
+
+.docker/
+docker-data/
+.container-data/
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+
+# -----------------------------------------------------------------------------
+# 19. Local security-scanner and analysis outputs
+# -----------------------------------------------------------------------------
+
+.bandit
+.bandit-cache/
+.safety/
+.semgrep/
+.sarif-local/
+security-scan-output/
+dependency-scan-output/
+local-scan-reports/
+
+# -----------------------------------------------------------------------------
+# 20. Local release verification and checksum scratch outputs
+# -----------------------------------------------------------------------------
+
+verification-temp/
+verification-output/
+checksum-temp/
+hash-output/
+manifest-temp/
+
+# -----------------------------------------------------------------------------
+# 21. Explicitly preserve selected repository-controlled files
+# -----------------------------------------------------------------------------
+
+# Keep intentionally version-controlled templates and public documentation.
+!.env.example
+!.env.template
+
+# Keep the root Git ignore policy itself.
+!.gitignore
+
+# =============================================================================
+# END OF FILE
+# =============================================================================
